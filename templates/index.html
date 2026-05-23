@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McDonald's Auto Claimer</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <h1>🍔 McDonald's Auto Claimer</h1>
+            <p>Model Context Protocol Manager</p>
+        </header>
+
+        <main>
+            <section class="card config-card">
+                <h2>Configuration</h2>
+                <div class="input-group">
+                    <label for="serverCmd">MCP Server Command</label>
+                    <input type="text" id="serverCmd" placeholder="e.g., npx -y mcd-mcp-server">
+                </div>
+                <div class="input-group">
+                    <label for="token">MCP Token</label>
+                    <input type="password" id="token" placeholder="Enter your token from open.mcd.cn">
+                </div>
+                <div class="input-group time-group">
+                    <label for="scheduleTime">Daily Schedule Time</label>
+                    <input type="time" id="scheduleTime">
+                </div>
+                <button id="saveConfigBtn" class="btn primary">Save Configuration</button>
+            </section>
+
+            <section class="card action-card">
+                <h2>Manual Trigger</h2>
+                <p>Run the coupon claim process right now.</p>
+                <button id="claimBtn" class="btn pulse-btn">Claim Coupons Now</button>
+            </section>
+
+            <section class="card logs-card">
+                <h2>System Logs</h2>
+                <div class="terminal" id="terminal">
+                    <!-- Logs injected via JS -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/main.js"></script>
+</body>
+</html>
